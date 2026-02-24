@@ -1,0 +1,67 @@
+:root {
+    --color-header: #540863;
+    --color-header-text: #ffd3d5;
+    --color-login-text: #1a020b;
+    --color-background-form: #e49ba6;
+    --color-footer: #92487a;
+}
+
+.default-header {
+    grid-area: cabecalho;
+    display: flex;
+    padding: 15px 30px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-header);
+}
+
+.default-navigation ul{
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+}
+
+
+.default-navigation ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--color-header-text);
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 7px 6px;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.default-navigation ul li a:hover {
+    color: white;
+    border-bottom: 1px solid white;
+}
+
+.default-logo a {
+    text-decoration: none;
+    font-family: "Manrope", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 1.7rem;
+    color: white;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px var(--color-login-text);
+}
+
+main {
+    grid-area: conteudo;
+}
+
+footer {
+    grid-area: rodape;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 100px 1fr 150px;
+    grid-template-areas: 'cabecalho' 'conteudo' 'rodape';
+}
+
