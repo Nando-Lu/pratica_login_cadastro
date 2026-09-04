@@ -10,6 +10,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
 
+    <!-- Fontes para textos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="./css/login.css">
 </head>
@@ -21,25 +26,29 @@
                 <li><a href="#">início</a></li>
                 <li><a href="#">contato</a>
                 </li>
-                <li><a href="#">registrar-se</a></li>
+                <li><a href="registro.html">registrar-se</a></li>
                 <li><a href="#" class="login-link">login</a></li>
             </ul>
         </nav>
     </header>
-    <main>
+    <main class="login-main">
         <div class="imagem-iterativa">
-            <img src="#" alt="Imagem iterativa">
+            <img src="#" alt="Imagem interativa">
         </div>
         <section class="login-main-section">
-            <h2>Entrar na conta</h2>
+            <h1>Entrar</h1>
             <form action="#" method="post">
-                <label for="login-email">e-mail</label>
-                <input type="email" name="email" id="login-email">
-                <label for="password-login">senha</label>
-                <input type="password" name="password" id="password-login">
+                <div class="form-input">
+                    <label for="login-email">Email:</label>
+                    <input type="email" name="email" id="login-email" class="input-style">
+                </div>
+                <div class="form-input">
+                    <label for="password-login">Senha:</label>
+                    <input type="password" name="password" id="password-login" class="input-style">
+                </div>
                 <button type="submit">Entrar</button>
             </form>
-            <p>Não tem uma conta?<a href="#">Registrar-se</a></p>
+            <p>Não tem uma conta?<a href="registro.html"> Registrar-se</a></p>
         </section>
     </main>
     <footer class="default-footer"></footer>
