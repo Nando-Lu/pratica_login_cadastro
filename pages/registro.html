@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+
+    <!--Fonte da logo-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+     <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Fontes para textos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/intro.css">
+</head>
+<body>
+    <header class="default-header">
+        <p class="default-logo"><a href="#">Praticando</a></p>
+        <nav class="default-navigation">
+            <button class="nav-button-close" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <ul>
+                <li><a href="#">início</a></li>
+                <li><a href="#">contato</a>
+                </li>
+                <li><a href="/registro">registrar-se</a></li>
+                <li><a href="/login">login</a></li> 
+            </ul>
+        </nav>
+        <button class="nav-button-open" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+    </header>
+
+    <div class="menu-overlay"></div>
+
+    <main class="generic-main">
+        <section class="generic-main-section">
+            <h1>Cadastrar-se</h1>
+            <form action="#" method="post">
+                <div class="form-input">
+                    <label for="name-register">Nome:</label>
+                    <input type="text" name="name-register" id="name-register" class="input-style" required>
+                </div>
+                <div class="form-input">
+                    <label for="email-register">E-mail:</label>
+                    <input type="email" name="email-register" id="email-register" class="input-style" required placeholder="example@email.com">
+                </div>
+                <div class="form-input">
+                    <label for="email-register-verify">Confirmar E-mail:</label>
+                    <input type="email" name="email-register-verify" id="email-register-verify" class="input-style" placeholder="example@email.com" required>    
+                </div>
+
+                <p class="email-verify-message"></p>
+
+                <hr class="horizontal-division">
+
+                <div class="form-input">
+                    <label for="password-register">Senha:</label>
+                    <input type="password" name="password-register" id="password-register" class="input-style" required>
+                </div>     
+                <ul class="password-rules">A senha deve:
+                    <li>Possuir pelo menos oito caracteres</li>
+                    <li>Possuir um dos caracteres: #, !, @ ou $</li>
+                    <li>Possuir pelo menos uma letra maiústula</li>
+                </ul>
+                <div class="form-input">
+                    <label for="password-register-verify">Confirmar Senha:</label>
+                    <input type="password" name="password-register-verify" id="password-register-verify" class="input-style" required>
+                </div>
+                <p class="password-verify-message"></p>
+                
+
+                <button type="submit" class="submit-btn">Confirmar</button>
+            </form>
+            <p class="swap-link">Já tem uma conta?<a href="login.html"> Entrar</a></p>
+        </section>
+
+        <script src="../assets/js/intro.js"></script>  
+    </main>
+    <footer class="default-footer">
+        <p>&copy;2026</p>
+    </footer>
+</body>
+</html>

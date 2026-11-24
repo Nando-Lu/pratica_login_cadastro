@@ -1,0 +1,275 @@
+:root {
+    --color-header: #540863;
+    --color-header-text: #ffd3d5;
+    --color-login-text: #1a020b;
+    --color-background-main-section: #e49ba6;
+    --color-background-main: #e9e0e7;
+    --color-footer: #92487a;
+    --color-nav-open: #2b0532;
+}
+
+.imagem-interativa {
+    display: none;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    grid-template-areas: 
+    "cabecalho"
+    "conteudo"
+    "rodape";
+}
+
+.default-header {
+    grid-area: cabecalho;
+    background-color: var(--color-header);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 2.1rem;
+}
+
+.default-header .default-logo a{
+    font-family: "Quicksand", "Manrope", sans-serif;
+    font-size: 2.3rem;
+    color: inherit;
+    text-decoration: none;
+    text-shadow: 1px 1px 3px black;
+}
+
+.default-header .default-navigation{
+    background-color: var(--color-nav-open);
+    width: fit-content;
+    min-height: 100dvh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    transform: translateX(100%);
+    z-index: 3;
+    transition: transform 0.3s ease;
+    padding: 7px 0;
+}
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-color: transparent;
+    transition: background-color 0.4s ease-out;
+}
+
+/* Implementado com JavaScript - Início */
+.default-header .default-navigation.menu-open {
+    transform: translateX(0);
+}
+
+.menu-overlay.on {
+    z-index: 2;
+    background-color: rgb(0 0 0 / 60%);
+}
+
+#email-register-verify.no-equal, #password-register-verify.no-equal {
+    outline: none;
+    outline: 2px solid #b00020;
+}
+
+.password-rules {
+    font-size: 1.2rem;
+    margin-top: -0.9rem;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style-type: none;
+    line-height: 1.25;
+}
+
+.password-rules li {
+    color: #b00020;
+}
+
+.password-rules > li.is-check {
+    color: #008707;
+}
+
+.email-verify-message, .password-verify-message {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    color: #b00020;
+    margin-top: -0.9rem;
+    min-height: 1.5em;
+}
+
+/* Implementado com JavaScript - Fim */
+
+
+
+.default-header .default-navigation ul {
+    align-self: stretch;
+    width: 100%;
+    list-style-type: none;
+    padding: 0.7em 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.default-header .default-navigation ul a {
+    display: inline-block;
+    width: 100%;
+    padding: 14px 19px;
+    color: white;
+    font-family: "Open sans", 'Times New Roman', Times, serif;
+    text-decoration: none;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease;
+}
+
+.default-header .default-navigation ul a:hover {
+    background-color: var(--color-header);
+}
+
+.default-header .nav-button-close {
+    cursor: pointer;
+    font-size: 2.2rem;
+    background: transparent;
+    color: inherit;
+    padding: 1px;
+    border: none;
+    min-height: 4.4rem;
+    min-width: 4.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    margin-right: 5px;
+}
+
+.default-header .nav-button-open {
+    cursor: pointer;
+    font-size: 1.9rem;
+    background: transparent;
+    color: inherit;
+    padding: 1px;
+    border: none;
+    min-height: 4.4rem;
+    min-width: 4.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.default-header .nav-button-open:active {
+    transform: scale(0.9);
+    opacity: 0.8;
+}
+
+.default-header .nav-button-open:focus-visible {
+    outline: 2px solid var(--color-default-text);
+    outline-offset: 2px;
+}
+
+.generic-main {
+  grid-area: conteudo;
+  min-width: 0;
+  min-height: 0;
+  background-color: var(--color-background-main);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+
+.generic-main .generic-main-section {
+    width: clamp(15rem, 90%, 35rem);
+    text-align: center;
+    background-color: var(--color-background-main-section);
+    padding: 0.9rem 1.4rem;
+    border-radius: 6px;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, .3);
+}
+
+.generic-main .generic-main-section .swap-link{
+    font-family: "Open sans", 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+}
+
+.generic-main .generic-main-section h1 {
+    font-size: 2.7rem;
+    margin-bottom: 15px;
+    font-family: "Quicksand", "Manrope", sans-serif;;
+}
+
+.generic-main .generic-main-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+.generic-main .generic-main-section form > div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.generic-main .generic-main-section form > div .input-style {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0.8rem 0.7rem;
+    font-size: 1.4rem;
+    font-family: "Open sans", 'Times New Roman', Times, serif;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.horizontal-division {
+    border: none;
+    background-color: #1f0423;
+    height: 0.5px;
+}
+
+.generic-main .generic-main-section form > div label {
+    font-size: 1.3rem;
+    font-family: "Open sans", 'Times New Roman', Times, serif;
+    width: 6rem;
+    flex-shrink: 0;
+}
+
+.generic-main .generic-main-section form .forgot-password{
+    font-size: 1.4rem;
+    align-self: flex-end;
+    cursor: pointer;
+    margin-top: -0.5rem;
+}
+
+.generic-main .generic-main-section form .submit-btn {
+    padding: 0.9rem 0rem;
+    margin: -3px 0 10px 0;
+    letter-spacing: 1px;
+    border-radius: 6px;
+    background-color: var(--color-header);
+    color: white;
+    transition: transform 0.5s ease
+}
+
+.generic-main .generic-main-section form .submit-btn:active {
+    transform: scale(0.98);
+    background-color: #4b0858;
+    color: rgba(255, 255, 255, .7);
+}
+
+.default-footer {
+    font-size: 1.4rem;
+    text-align: center;
+    background-color: var(--color-footer);
+    padding: 2rem 0;
+    grid-area: rodape;
+    color: white;
+}
