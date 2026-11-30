@@ -40,6 +40,8 @@ btnNavClose.addEventListener("click", closeMenu);
 document.addEventListener("click", responsiveCloseMenu);
 
 // Tratando da verificação de email e senha
+const formRegister = document.querySelector('.form-register')
+const nameRegister = document.querySelector('#name-register')
 const emailRegister = document.querySelector('#email-register');
 const emailRegisterVerify = document.querySelector('#email-register-verify');
 const passwordRegister = document.querySelector('#password-register');
@@ -84,5 +86,15 @@ function verifyPassword(e) {
 passwordRegister.addEventListener("input", verifyPasswordChecklist)
 emailRegisterVerify.addEventListener("input", verifyEmail)
 passwordRegisterVerify.addEventListener("input", verifyPassword)
+formRegister.addEventListener("submit", (e) => {
+    const formatoComum = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const validName = nameRegister.value.trim() !== ''
+    const validEmails = (emailRegister.value.trim() === emailRegisterVerify.value.trim()) && (emailRegister.value !== '') && (formatoComum.test(emailRegister.value.trim()))
+    const validPassords = listPasswordRules.reduce((acc, element) => acc && element.classList.contains('is-check'), true)
 
+    if (!(validName && validEmails && validPassords)) {
+        e.preventDefault()
+        alert("Ops! Verifique as informações em seu formulário")
+    }
 
+})

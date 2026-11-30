@@ -1,0 +1,40 @@
+body {
+    background-color: rgb(253, 231, 249);
+    text-align: center;
+}
+
+.profile {
+    min-height: 100vh;
+    width: 80%;
+    margin: 8rem auto;
+    font-size: 1.6rem;
+}
+
+.profile__name, .profile__danger {
+    margin: 15px 0;
+}
+
+.profile__alter {
+    cursor: pointer;
+    font-size: inherit;
+    background-color: rgb(172, 172, 240);
+    padding: 2px 5px;
+    margin: 0 0 35px 0;
+}
+
+.profile__delete {
+    cursor: pointer;
+    font-size: inherit;
+    background-color: rgb(239, 144, 138);
+    padding: 2px 5px;
+    margin: 0 0 15px 0;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: rgb(44, 29, 58);
+}
+
+
+
